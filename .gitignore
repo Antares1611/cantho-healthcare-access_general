@@ -1,0 +1,24 @@
+# Heavy Geospatial Data (Keep out of Git)
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qgz
+*.qgs~
+
+# Large CSVs / Excel workbooks
+*.xlsx
+data/raw/
+data/processed/
+
+# Manuscript drafts & local artifacts
+*.docx
+~$*.docx
+__pycache__/
+.Rhistory
+.RData
+.DS_Store
