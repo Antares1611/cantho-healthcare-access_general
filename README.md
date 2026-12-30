@@ -1,7 +1,6 @@
 # Healthcare Accessibility across Road-Canal Networks: A Raster-Based 3SFCA Approach in Can Tho, Vietnam
 
 ![Status](https://img.shields.io/badge/Status-In%20Progress-amber?style=flat-square)
-![Target](https://img.shields.io/badge/Target-APRU%20SCL%202027-blue?style=flat-square)
 ![GIS](https://img.shields.io/badge/GIS-QGIS%20%7C%20GRASS%20r.cost-2E7D32?style=flat-square)
 ![Stats](https://img.shields.io/badge/Stats-R%20%7C%20ggplot2-276DC3?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
@@ -42,7 +41,7 @@ This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defi
 | Component | Tools & Parameters |
 | :--- | :--- |
 | **Spatial Engine** | QGIS 3.x, GRASS GIS (`r.cost`, Knight's move 16-neighbor routing) |
-| **Projection** | WGS 84 / UTM Zone 48N (`EPSG:32648`) for distance/cost; `EPSG:4326` & `EPSG:5897` (VN-2000) for cartography |
+| **Projection** | WGS 84 / UTM Zone 48N (`EPSG:32648`) and VN-2000 / TM-3 Zone 482 (`EPSG:5897`) |
 | **Travel Decay** | Continuous Gaussian decay: $W_{ij} = \exp(-d_{ij}^2 / \beta)$ ($\beta = 781$ for 60 min; $\beta = 195.4$ for 30 min) |
 | **Supply Weights ($S_j$)** | Three-tier clinical hierarchy: Tertiary (`200`), District (`50`), Commune Health Station (`5`) |
 | **Statistics & Viz** | R (`readxl`, `ggplot2`, `cairo_pdf`, `ragg`) — population-weighted quantiles, Lorenz/Gini, alluvial transitions |
