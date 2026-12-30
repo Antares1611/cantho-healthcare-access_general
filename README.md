@@ -36,7 +36,29 @@ This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defi
 
 ---
 
+## Visual Highlights
 
+### Study Area & Multi-Modal Inputs (QGIS, WGS 84)
+| Waterways & Canal Network | Road Hierarchy |
+| :---: | :---: |
+| ![Waterways](figures/maps/map01_waterways_wgs84.png) | ![Roads](figures/maps/map02_roads_wgs84.png) |
+
+| Population Distribution (30 m) | Deltaic Elevation (DEM) |
+| :---: | :---: |
+| ![Population](figures/maps/map03_population_wgs84.png) | ![Elevation](figures/maps/map04_elevation_wgs84.png) |
+
+### 5-Pillar Statistical Analysis (R)
+
+![Figure 1: Accessibility Shift](figures/charts/fig1_accessibility_shift.png)
+*Figure 1 (Pillar 1): Population-weighted accessibility distribution (log10) and representative urban vs. peripheral rural commune shifts.*
+
+| Tier Transition Cascade (Pillar 2) | All-103-Commune Sensitivity (Pillar 3) |
+| :---: | :---: |
+| ![Figure 2: Tier Transition](figures/charts/fig2_tier_transition.png) | ![Figure 3: 103 Communes Scatter](figures/charts/fig3_commune_scatter.png) |
+
+| Spatial Lorenz Curve & Gini (Pillar 4) | Priority Communes for Planning (Pillar 5) |
+| :---: | :---: |
+| ![Figure 4: Lorenz Curve and Gini](figures/charts/fig4_lorenz_gini.png) | ![Figure 5: Priority Communes](figures/charts/fig5_priority_communes.png) |
 
 ---
 
