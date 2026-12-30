@@ -36,6 +36,26 @@ This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defi
 
 ---
 
+## Visual Highlights
+
+### Study Area & Multi-Modal Inputs (QGIS, WGS 84)
+| Waterways & Canal Network | Road Hierarchy |
+| :---: | :---: |
+| ![Waterways](figures/maps/map01_waterways_wgs84.png) | ![Roads](figures/maps/map02_roads_wgs84.png) |
+
+| Population Distribution (30 m) | Deltaic Elevation (DEM) |
+| :---: | :---: |
+| ![Population](figures/maps/map03_population_wgs84.png) | ![Elevation](figures/maps/map04_elevation_wgs84.png) |
+
+### Key Statistical Results (R)
+![Accessibility Shift](figures/charts/fig1_accessibility_shift.png)
+*Figure 1: Population-weighted accessibility distribution and representative urban vs. rural commune shifts (Scenario A vs. Scenario B).*
+
+![Spatial Lorenz Curve and Gini](figures/charts/fig4_lorenz_gini.png)
+*Figure 4: Spatial Lorenz curve and Gini coefficient illustrating widened inequality under 30-minute self-transport.*
+
+---
+
 ## Methodology & Tech Stack
 
 | Component | Tools & Parameters |
