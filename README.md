@@ -39,11 +39,11 @@ This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defi
 ## Visual Highlights
 
 ### Study Area & Multi-Modal Inputs (QGIS, WGS 84)
-| Waterways & Canal Network | Road Hierarchy |
+| Waterways & Canal Network | Road Network |
 | :---: | :---: |
 | ![Waterways](maps/map01_waterways_wgs84.png) | ![Roads](maps/map02_roads_wgs84.png) |
 
-| Population Distribution (30 m) | Deltaic Elevation (DEM) |
+| Population Distribution (30 m) | Elevation (DEM) |
 | :---: | :---: |
 | ![Population](maps/map03_population_wgs84.png) | ![Elevation](maps/map04_elevation_wgs84.png) |
 
