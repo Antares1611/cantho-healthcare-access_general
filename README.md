@@ -5,18 +5,18 @@
 ![Stats](https://img.shields.io/badge/Stats-R%20%7C%20ggplot2-276DC3?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
-> **Companion Interactive Lab:** Explore the mathematical evolution behind this study (2SFCA → 3SFCA → Huff-3SFCA → MHV3SFCA) in the **[Floating Catchment Area (FCA) Methodology Lab](https://antares1611.github.io/cantho-healthcare-access_methodology/)** *(GitHub repo: [`cantho-healthcare-access_methodology`](https://github.com/Antares1611/cantho-healthcare-access_methodology))*[cite: 2, 5].
+> **Companion Interactive Lab:** Explore the mathematical evolution behind this study (2SFCA → 3SFCA → Huff-3SFCA → MHV3SFCA) in the **[Floating Catchment Area (FCA) Methodology Lab](https://antares1611.github.io/cantho-healthcare-access_methodology/)** *(GitHub repo: [`cantho-healthcare-access_methodology`](https://github.com/Antares1611/cantho-healthcare-access_methodology))*.
 
 <!-- Uncomment the line below once you upload your preview figure to figures/ -->
 <!-- ![Healthcare Accessibility Shift in Can Tho](figures/fig1_accessibility_shift.png) -->
 
 ## Overview
 
-In urban planning settings, spatial accessibility data needed to guide healthcare infrastructure development are often scarce and confined to major metropolitan cores, leaving facility planning reliant on static administrative boundaries rather than multi-modal travel behavior and local geography[cite: 7, 8]. 
+In urban planning settings, spatial accessibility data needed to guide healthcare infrastructure development are often scarce and confined to major metropolitan cores, leaving facility planning reliant on static administrative boundaries rather than multi-modal travel behavior and local geography. 
 
-This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defined by a unique water-based urban morphology. Using a continuous raster friction surface and a **Three-Step Floating Catchment Area (3SFCA)** model, we evaluate emergency healthcare accessibility across **3.36 million residents** and **257 geocoded healthcare facilities**, comparing[cite: 7, 8]:
-- **Scenario A (Theoretical Ambulance Transit):** 60-minute motorized catchment (roads only; narrow tracks `<3 m` and unbridged canals treated as barriers)[cite: 7, 8].
-- **Scenario B (Realistic Self-Transport):** 30-minute multi-modal catchment (motorbike on narrow rural tracks and boat along navigable canals)[cite: 7, 8].
+This study addresses those gaps in **Can Tho City, Mekong Delta**, a region defined by a unique water-based urban morphology. Using a continuous raster friction surface and a **Three-Step Floating Catchment Area (3SFCA)** model, we evaluate emergency healthcare accessibility across **3.36 million residents** and **257 geocoded healthcare facilities**, comparing:
+- **Scenario A (Theoretical Ambulance Transit):** 60-minute motorized catchment (roads only; narrow tracks `<3 m` and unbridged canals treated as barriers).
+- **Scenario B (Realistic Self-Transport):** 30-minute multi-modal catchment (motorbike on narrow rural tracks and boat along navigable canals).
 
 ---
 
